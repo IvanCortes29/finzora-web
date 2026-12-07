@@ -52,6 +52,10 @@ function App() {
       </section>
 
       <footer className="footer">
+        <nav className="footer-links" aria-label="Privacidad y cuenta">
+          <a href="/privacidad/">Política de privacidad</a>
+          <a href="/eliminar-cuenta/">Solicitar eliminación de cuenta</a>
+        </nav>
         <p>© 2026 Finzora</p>
       </footer>
     </main>

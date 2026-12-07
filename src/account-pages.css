@@ -1,0 +1,16 @@
+@import './index.css';
+
+.account-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: clamp(24px, 6vw, 56px);
+  line-height: 1.6;
+}
+
+.account-page header { display: flex; margin-bottom: 24px; }
+.account-page h1, .account-page h2 { color: #0b1328; line-height: 1.25; }
+.account-page h1 { margin: 8px 0 18px; font-size: clamp(1.8rem, 5vw, 2.5rem); }
+.account-page h2 { margin: 28px 0 8px; font-size: 1.2rem; }
+.account-page a { color: var(--accent); text-underline-offset: 0.16em; }
+.account-page .draft { color: var(--text); font-weight: 680; }
+.account-page :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
