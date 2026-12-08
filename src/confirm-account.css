@@ -1,0 +1,35 @@
+.confirmation-page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+}
+
+.confirmation-panel {
+  width: 100%;
+  padding: clamp(24px, 6vw, 40px);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--surface);
+  text-align: center;
+}
+
+.confirmation-panel header { justify-content: center; }
+.confirmation-panel img { height: auto; }
+.confirmation-panel h1 { margin-bottom: 12px; }
+.confirmation-panel p { margin: 0; }
+
+.confirmation-panel .confirmation-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 24px;
+  padding: 10px 22px;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #7c3aed, #2563ff);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.confirmation-panel .confirmation-action[hidden] { display: none; }
