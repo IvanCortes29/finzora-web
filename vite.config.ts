@@ -16,7 +16,7 @@ export default defineConfig(({ mode }) => {
     plugins: [react()],
     build: {
       rolldownOptions: {
-        input: ['index.html', 'privacidad/index.html', 'eliminar-cuenta/index.html', 'confirmar-cuenta/index.html'],
+        input: ['index.html', 'privacidad/index.html', 'eliminar-cuenta/index.html', 'confirmar-cuenta/index.html', 'qa/abrir-finzora/index.html'],
       },
     },
   }
